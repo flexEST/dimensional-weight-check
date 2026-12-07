@@ -1,0 +1,5 @@
+id,service,length_mm,width_mm,height_mm,actual_g,billed_g
+BOX-A,synthetic-parcel,321,215,190,1800,3000
+BOX-B,synthetic-parcel,180,100,130,1090,1500
+BOX-C,synthetic-express,90,80,40,175,400
+BOX-D,synthetic-express,280,225,165,1100,1700

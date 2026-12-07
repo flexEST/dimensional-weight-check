@@ -1,0 +1,3 @@
+service,divisor_cm3_per_kg,dimension_step_mm,bill_step_g,minimum_g
+synthetic-parcel,5000,10,500,0
+synthetic-express,6000,5,100,300
